@@ -8,7 +8,7 @@ A tailored Clash / Mihomo routing ruleset for Google Antigravity, Google Jules, 
 
 ## 📌 Included Services / 包含服务
 
-- **Google Antigravity**: `antigravity.google`, `antigravity-unleash.goog`
+- **Google Antigravity**: `antigravity.google`, `antigravity-unleash.goog`, `jetski-webchannel.googleapis.com`
 - **Google Jules** (Coding Agent): `jules.google`, `jules.google.com`
 - **Cloud Code & Developer APIs**: `cloudcode-pa.googleapis.com`, `daily-cloudcode-pa.googleapis.com`, `aicode.googleapis.com`, `aiplatform.googleapis.com`
 - **Google Gemini & AI Studio**: `gemini.google.com`, `aistudio.google.com`, `generativelanguage.googleapis.com`, `proactivebackend-pa.googleapis.com`, `alkalimakersuite-pa.clients6.google.com`
@@ -34,9 +34,14 @@ A tailored Clash / Mihomo routing ruleset for Google Antigravity, Google Jules, 
 
 ### 1. jsDelivr CDN URL / 规则集地址
 
-```text
-https://testingcf.jsdelivr.net/gh/Floatingcloud01/clash-rules-antigravity@main/antigravity.yaml
-```
+- **Clash / Mihomo (`.yaml`)**:
+  ```text
+  https://testingcf.jsdelivr.net/gh/Floatingcloud01/clash-rules-antigravity@main/antigravity.yaml
+  ```
+- **Shadowrocket / Surge / Loon / Quantumult X (`.list`)**:
+  ```text
+  https://testingcf.jsdelivr.net/gh/Floatingcloud01/clash-rules-antigravity@main/antigravity.list
+  ```
 
 ### 2. Clash Configuration Example / 配置示例
 
